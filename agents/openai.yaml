@@ -1,0 +1,4 @@
+interface:
+  display_name: "划稿"
+  short_description: "从完整逐字稿标黄、搭骨架并按原话重构，换到目标观众视角终审"
+  default_prompt: "请用 $juwa-huagao 给这份逐字稿划稿，围绕主线保留素材的活性，成篇后从目标观众的视角终审。"
